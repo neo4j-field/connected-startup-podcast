@@ -20,7 +20,7 @@ We ask every guest the same question: *describe the moment you realized a graph 
 | [004](episodes/ep004-alex-dollery-taskd.md) | Alex Dollery | [Taskd](https://taskd.ai/) | September 17, 2026 | [![YouTube](https://img.shields.io/badge/YouTube-red?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=MOT3LvWMRug) | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/events/7505328681788227585/) |
 | [005](episodes/ep005-bedir-yilmaz-lcmd.md) | Bedir Yilmaz | [lcmd](https://lcmd.io/) | October 15, 2026 | [![YouTube](https://img.shields.io/badge/YouTube-red?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=ykjoIgDPm3s) | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/events/7515822170078433280/) |
 | [006](episodes/ep006-ric-vezza-vh3-ai.md) | Ric Vezza | [VH3 AI](https://www.vh3.ai) | November 19, 2026 | [![YouTube](https://img.shields.io/badge/YouTube-red?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=QAdbm7V0uzE) | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/events/7528490182103449600/) |
-| 007 | TBD | — | December 17, 2026 | | |
+| [007](episodes/ep007-abtin-aghagolian-pikd.md) | Dr. Abtin Aghagolian | [Pikd](https://pikd.app) | December 17, 2026 | | |
 | 008 | TBD | — | January 21, 2027 | | |
 | 009 | TBD | — | February 18, 2027 | | |
 | 010 | TBD | — | March 18, 2027 | | |
