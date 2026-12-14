@@ -7,8 +7,8 @@
 
 ## Watch & Listen
 
-- **YouTube:** TBD
-- **LinkedIn:** TBD
+- **YouTube:** [Watch on YouTube](https://www.youtube.com/watch?v=ns6aeWfbcxE)
+- **LinkedIn:** [Watch on LinkedIn](https://www.linkedin.com/events/7538295894874648576/)
 
 ---
 
