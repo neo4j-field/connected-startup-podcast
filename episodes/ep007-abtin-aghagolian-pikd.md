@@ -14,13 +14,15 @@
 
 ## About Dr. Abtin Aghagolian
 
-TBD
+Dr. Abtin Aghagolian is Co-Founder & CTO of Pikd, a London spatial computing company that anchors digital experiences to real places. Before Pikd he founded a venture studio and shipped eleven platforms. He first came across graph databases while studying Computer Science at the University of St Andrews, holds a DBA from the University of Tehran, and has a UK patent pending for privacy-preserving augmented reality.
 
 ---
 
 ## About Pikd
 
-TBD
+Pikd is a London spatial computing company that anchors digital experiences to real places, with its location layer running on Neo4j. Pikd has placed over 235,000 geo-located digital assets across the UK, Kazakhstan and Nigeria, in campaigns for brands including Red Bull, Burger King and FC Kairat and with partners such as the London Design Biennale and the Central District Alliance.
+
+This December Pikd is bringing part of central London's Christmas lights to life as an interactive trail.
 
 - **Website:** [pikd.app](https://pikd.app)
 
